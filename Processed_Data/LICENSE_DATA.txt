@@ -1,0 +1,8 @@
+WiMANS source and derived-data attribution
+Original dataset: WiMANS, by Shuokang Huang et al., ECCV 2024.
+Source: https://www.kaggle.com/datasets/shuokanghuang/wimans (version 1)
+Repository: https://github.com/huangshk/WiMANS
+Publisher metadata lists: CC BY-NC-SA 4.0.
+License: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+The included original CSI clips, derived sample annotations and transformed data are distributed under CC BY-NC-SA 4.0. Changes include selecting single-person 5 GHz recordings, merging sit_down and lie_down into one class, computing processed amplitude descriptors, and splitting by person. No original video is included. The project is not endorsed by the original authors.
