@@ -78,3 +78,7 @@ Dataset: https://www.kaggle.com/datasets/shuokanghuang/wimans
 Original repository: https://github.com/huangshk/WiMANS
 
 See `Processed_Data/LICENSE_DATA.txt` for dataset attribution and licensing information.
+
+## Download Processed Data
+
+Download [features.zip](https://github.com/i2iid/SHABAH/releases/download/v1.0.0/features.zip) from release v1.0.0. The archive is hosted in Releases because of its size. Extract it locally for model training and evaluation, and configure the notebook data paths as needed. See [Processed_Data](Processed_Data/) for preprocessing and attribution.
