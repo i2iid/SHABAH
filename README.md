@@ -1,23 +1,80 @@
-# SHABAH — Senior Project 1
+# SHABAH | الشبح
 
-**Wi-Fi CSI-Based Human Activity Recognition and Avatar Visualization**  
-University of Jeddah | College of Computer Science and Engineering | 2026–2027
+## Wi-Fi CSI-Based Human Activity Recognition and Avatar Visualization
 
-## Project overview
-SHABAH investigates device-free human activity recognition using prerecorded Wi-Fi Channel State Information (CSI). The primary CNN–BiGRU classifier combines temporal, spectral and motion representations.
+**University of Jeddah**  
+College of Computer Science and Engineering  
+Department of Computer Science and AI  
+Senior Project 1 | Academic Year 2026–2027
 
-## Primary evaluation
-The primary model uses six leave-one-participant-out (LOPO) folds.
+## Project Overview
 
-| Metric | Result |
+SHABAH investigates device-free Human Activity Recognition (HAR) using Wi-Fi Channel State Information (CSI). The project focuses on recognizing human activities performed by previously unseen participants using prerecorded CSI signals.
+
+The proposed hybrid CNN–BiGRU architecture combines temporal, spectral, and motion-related feature representations.
+
+## Dataset
+
+- Dataset: WiMANS, Kaggle Version 1
+- Frequency band: 5 GHz
+- Participants: 6
+- Recordings: 1,188
+- Single-person activity recognition
+- Evaluation: Leave-One-Participant-Out (LOPO)
+
+### Activity Classes
+
+- Nothing
+- Walking
+- Jumping
+- Waving
+- Relaxed (Sitting Down and Lying Down)
+
+## Primary Model Results
+
+| Evaluation Metric | Result |
 |---|---:|
-| Pooled accuracy | 93.43% |
-| Balanced accuracy | 93.28% |
-| Pooled macro-F1 | 93.06% |
-| Correct predictions | 1,110 / 1,188 |
+| Accuracy | 93.43% |
+| Balanced Accuracy | 93.28% |
+| Pooled Macro-F1 | 93.06% |
+| Correct Predictions | 1,110 / 1,188 |
 
-## Data attribution
-WiMANS v1, Shuokang Huang et al., ECCV 2024. See https://github.com/huangshk/WiMANS and the applicable CC BY-NC-SA 4.0 data license.
+## Experimental Evaluation
 
-## Upload status
-Project files are pending upload.
+- Participant-held-out evaluation
+- Feature branch ablation study
+- Attention versus mean pooling comparison
+- Alternative supervised and unsupervised model experiments
+
+## Repository Structure
+
+- `Models/`: Model training notebooks, attention ablation experiments, and primary hybrid checkpoints.
+- `Processed_Data/`: Dataset preprocessing notebook, recording manifest, and dataset attribution.
+
+## Project Scope
+
+Senior Project 1 focuses on dataset preparation, model development, offline evaluation, and Unity interface design.
+
+Unity implementation, model integration, and functional testing are planned for Senior Project 2.
+
+## Team Members
+
+- Hutaf Alkhudaydi
+- Maram Moulakhila
+- Joud Almansour
+- Raghad Alharthi
+- Atheer Alsaedi
+
+## Supervisor
+
+Dr. Alyah AlQurashi
+
+## Dataset Attribution
+
+This project uses the WiMANS dataset by Huang et al. (ECCV 2024).
+
+Dataset: https://www.kaggle.com/datasets/shuokanghuang/wimans
+
+Original repository: https://github.com/huangshk/WiMANS
+
+See `Processed_Data/LICENSE_DATA.txt` for dataset attribution and licensing information.
